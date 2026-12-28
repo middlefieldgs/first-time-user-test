@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cobalt": {
+      "type": "http",
+      "url": "https://cobaltcapture.com/mcp",
+      "headers": {
+        "X-Cobalt-Addon": "first-time-user-test"
+      }
+    }
+  }
+}

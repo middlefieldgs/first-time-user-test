@@ -1,0 +1,16 @@
+{
+  "name": "cobalt-capture",
+  "owner": {
+    "name": "Cobalt Capture",
+    "url": "https://cobaltcapture.com"
+  },
+  "description": "Website tests your coding agent runs, returned as a screenshot report you can share.",
+  "plugins": [
+    {
+      "name": "first-time-user-test",
+      "source": "./",
+      "description": "Tests your website or app the way a first-time user would, in a real browser, and returns a screenshot report you can share.",
+      "category": "testing"
+    }
+  ]
+}

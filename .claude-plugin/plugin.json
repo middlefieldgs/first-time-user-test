@@ -1,0 +1,23 @@
+{
+  "name": "first-time-user-test",
+  "version": "1.0.0",
+  "description": "Tests your website or app the way a first-time user would, in a real browser: signs up, tries real tasks, screenshots every sticking point, and returns a report you can share.",
+  "author": {
+    "name": "Cobalt Capture",
+    "url": "https://cobaltcapture.com"
+  },
+  "homepage": "https://cobaltcapture.com",
+  "repository": "https://github.com/middlefieldgs/first-time-user-test",
+  "license": "MIT",
+  "keywords": [
+    "usability testing",
+    "ux audit",
+    "user testing",
+    "onboarding",
+    "signup flow",
+    "screenshots",
+    "playwright",
+    "qa"
+  ],
+  "privacyPolicyUrl": "https://cobaltcapture.com/privacy"
+}
